@@ -1,0 +1,82 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        "surface": "#060e20",
+        "surface-container": "#0f1930",
+        "surface-container-low": "#091328",
+        "surface-container-high": "#141f38",
+        "surface-container-highest": "#192540",
+        "surface-container-lowest": "#000000",
+        "surface-bright": "#1f2b49",
+        "surface-dim": "#060e20",
+        "surface-variant": "#192540",
+        "on-surface": "#dee5ff",
+        "on-surface-variant": "#a3aac4",
+        "primary": "#85adff",
+        "primary-dim": "#689dfd",
+        "primary-container": "#6c9fff",
+        "primary-fixed": "#6c9fff",
+        "on-primary": "#002c65",
+        "on-primary-fixed": "#000000",
+        "secondary": "#c180ff",
+        "secondary-dim": "#9c48ea",
+        "secondary-container": "#6f00be",
+        "secondary-fixed": "#e5c6ff",
+        "on-secondary": "#33005b",
+        "tertiary": "#a6ffb4",
+        "tertiary-dim": "#65e888",
+        "tertiary-container": "#74f794",
+        "on-tertiary": "#00652d",
+        "error": "#ff6e84",
+        "error-dim": "#d73357",
+        "error-container": "#a70138",
+        "on-error": "#490013",
+        "outline": "#6d758c",
+        "outline-variant": "#40485d",
+      },
+      borderRadius: {
+        "DEFAULT": "1rem",
+        "lg": "2rem",
+        "xl": "3rem",
+      },
+      fontFamily: {
+        "headline": ["Manrope", "sans-serif"],
+        "body": ["Inter", "sans-serif"],
+        "label": ["Space Grotesk", "sans-serif"],
+        "code": ["SF Mono", "Fira Code", "monospace"],
+      },
+      animation: {
+        "blob": "blob 7s infinite",
+        "float": "float 6s ease-in-out infinite",
+        "pulse-glow": "pulse-glow 2s ease-in-out infinite",
+        "gradient-shift": "gradient-shift 8s ease infinite",
+      },
+      keyframes: {
+        blob: {
+          "0%, 100%": { transform: "translate(0, 0) scale(1)" },
+          "33%": { transform: "translate(30px, -50px) scale(1.1)" },
+          "66%": { transform: "translate(-20px, 20px) scale(0.9)" },
+        },
+        float: {
+          "0%, 100%": { transform: "translateY(0)" },
+          "50%": { transform: "translateY(-20px)" },
+        },
+        "pulse-glow": {
+          "0%, 100%": { boxShadow: "0 0 20px rgba(106, 158, 255, 0.4)" },
+          "50%": { boxShadow: "0 0 40px rgba(106, 158, 255, 0.7)" },
+        },
+        "gradient-shift": {
+          "0%, 100%": { "background-position": "0% 50%" },
+          "50%": { "background-position": "100% 50%" },
+        },
+      },
+    },
+  },
+  plugins: [],
+}
